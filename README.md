@@ -1,7 +1,7 @@
 # Laundry-Services-Hero-Section
 A modern and responsive **Hero Section UI** for a Laundry Service web application built using **HTML and CSS**.
 
-🔗 **Live Demo:** https://laundryservices-herosection.netlify.app
+🔗 **Live Demo:** https://laundryservices-herosection.netlify.app/
 
 ---
 ## Features of this project implemented :
